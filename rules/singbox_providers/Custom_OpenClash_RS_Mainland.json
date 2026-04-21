@@ -1,0 +1,149 @@
+{
+  "outbounds": [
+    { "tag": "🚀 手动选择", "type": "selector", "outbounds": [ "♻️ 自动选择", "🇭🇰 香港节点", "🇺🇸 美国节点", "🇯🇵 日本节点", "🇸🇬 新加坡节点", "🇼🇸 台湾节点", "🇰🇷 韩国节点", "🎯 全球直连", {providers_tags} ] },
+    { "tag": "♻️ 自动选择", "type": "urltest", "tolerance": 50, "use_all_providers": true },
+
+    { "tag": "💬 即时通讯", "type": "selector", "outbounds": [ "🚀 手动选择", "♻️ 自动选择", "🇭🇰 香港节点", "🇺🇸 美国节点", "🇯🇵 日本节点", "🇸🇬 新加坡节点", "🇼🇸 台湾节点", "🇰🇷 韩国节点", "🎯 全球直连", {providers_tags} ] },
+    { "tag": "🌐 社交媒体", "type": "selector", "outbounds": [ "🚀 手动选择", "♻️ 自动选择", "🇭🇰 香港节点", "🇺🇸 美国节点", "🇯🇵 日本节点", "🇸🇬 新加坡节点", "🇼🇸 台湾节点", "🇰🇷 韩国节点", "🎯 全球直连", {providers_tags} ] },
+    { "tag": "🚀 GitHub", "type": "selector", "outbounds": [ "🚀 手动选择", "♻️ 自动选择", "🇭🇰 香港节点", "🇺🇸 美国节点", "🇯🇵 日本节点", "🇸🇬 新加坡节点", "🇼🇸 台湾节点", "🇰🇷 韩国节点", "🎯 全球直连", {providers_tags} ] },
+    { "tag": "🤖 ChatGPT", "type": "selector", "outbounds": [ "🚀 手动选择", "♻️ 自动选择", "🇸🇬 新加坡节点", "🇭🇰 香港节点", "🇺🇸 美国节点", "🇯🇵 日本节点", "🇼🇸 台湾节点", "🇰🇷 韩国节点", {providers_tags} ] },
+    { "tag": "🤖 AI服务", "type": "selector", "outbounds": [ "🚀 手动选择", "♻️ 自动选择", "🇸🇬 新加坡节点", "🇭🇰 香港节点", "🇺🇸 美国节点", "🇯🇵 日本节点", "🇼🇸 台湾节点", "🇰🇷 韩国节点", {providers_tags} ] },
+    { "tag": "🎶 TikTok", "type": "selector", "outbounds": [ "🚀 手动选择", "♻️ 自动选择", "🇭🇰 香港节点", "🇺🇸 美国节点", "🇯🇵 日本节点", "🇸🇬 新加坡节点", "🇼🇸 台湾节点", "🇰🇷 韩国节点", {providers_tags} ] },
+    { "tag": "📹 YouTube", "type": "selector", "outbounds": [ "🚀 手动选择", "♻️ 自动选择", "🇸🇬 新加坡节点", "🇭🇰 香港节点", "🇺🇸 美国节点", "🇯🇵 日本节点", "🇼🇸 台湾节点", "🇰🇷 韩国节点", {providers_tags} ] },
+    { "tag": "🎥 Netflix", "type": "selector", "outbounds": [ "🚀 手动选择", "♻️ 自动选择", "🇸🇬 新加坡节点", "🇭🇰 香港节点", "🇺🇸 美国节点", "🇯🇵 日本节点", "🇼🇸 台湾节点", "🇰🇷 韩国节点", {providers_tags} ] },
+    { "tag": "🎥 DisneyPlus", "type": "selector", "outbounds": [ "🚀 手动选择", "♻️ 自动选择", "🇸🇬 新加坡节点", "🇭🇰 香港节点", "🇺🇸 美国节点", "🇯🇵 日本节点", "🇼🇸 台湾节点", "🇰🇷 韩国节点", {providers_tags} ] },
+    { "tag": "🎥 HBO", "type": "selector", "outbounds": [ "🚀 手动选择", "♻️ 自动选择", "🇸🇬 新加坡节点", "🇭🇰 香港节点", "🇺🇸 美国节点", "🇯🇵 日本节点", "🇼🇸 台湾节点", "🇰🇷 韩国节点", {providers_tags} ] },
+    { "tag": "🎥 PrimeVideo", "type": "selector", "outbounds": [ "🚀 手动选择", "♻️ 自动选择", "🇸🇬 新加坡节点", "🇭🇰 香港节点", "🇺🇸 美国节点", "🇯🇵 日本节点", "🇼🇸 台湾节点", "🇰🇷 韩国节点", {providers_tags} ] },
+    { "tag": "🎥 AppleTV+", "type": "selector", "outbounds": [ "🚀 手动选择", "♻️ 自动选择", "🇸🇬 新加坡节点", "🇭🇰 香港节点", "🇺🇸 美国节点", "🇯🇵 日本节点", "🇼🇸 台湾节点", "🇰🇷 韩国节点", "🎯 全球直连", {providers_tags} ] },
+    { "tag": "🎥 Emby", "type": "selector", "outbounds": [ "🚀 手动选择", "♻️ 自动选择", "🎯 全球直连", "🇭🇰 香港节点", "🇺🇸 美国节点", "🇯🇵 日本节点", "🇸🇬 新加坡节点", "🇼🇸 台湾节点", "🇰🇷 韩国节点", {providers_tags} ] },
+    { "tag": "🎻 Spotify", "type": "selector", "outbounds": [ "🚀 手动选择", "♻️ 自动选择", "🎯 全球直连", "🇭🇰 香港节点", "🇺🇸 美国节点", "🇯🇵 日本节点", "🇸🇬 新加坡节点", "🇼🇸 台湾节点", "🇰🇷 韩国节点", {providers_tags} ] },
+    { "tag": "📺 Bahamut", "type": "selector", "outbounds": [ "🇼🇸 台湾节点", "🚀 手动选择", "🎯 全球直连", {providers_tags} ] },
+    { "tag": "🌎 国外媒体", "type": "selector", "outbounds": [ "🚀 手动选择", "♻️ 自动选择", "🇭🇰 香港节点", "🇺🇸 美国节点", "🇯🇵 日本节点", "🇸🇬 新加坡节点", "🇼🇸 台湾节点", "🇰🇷 韩国节点", {providers_tags} ] },
+    { "tag": "🛒 国外电商", "type": "selector", "outbounds": [ "🚀 手动选择", "♻️ 自动选择", "🎯 全球直连", "🇭🇰 香港节点", "🇺🇸 美国节点", "🇯🇵 日本节点", "🇸🇬 新加坡节点", "🇼🇸 台湾节点", "🇰🇷 韩国节点", {providers_tags} ] },
+    { "tag": "📢 谷歌FCM", "type": "selector", "outbounds": [ "🚀 手动选择", "♻️ 自动选择", "🇭🇰 香港节点", "🇺🇸 美国节点", "🇯🇵 日本节点", "🇸🇬 新加坡节点", "🇼🇸 台湾节点", "🇰🇷 韩国节点", {providers_tags} ] },
+    { "tag": "🇬 谷歌服务", "type": "selector", "outbounds": [ "🚀 手动选择", "♻️ 自动选择", "🇭🇰 香港节点", "🇺🇸 美国节点", "🇯🇵 日本节点", "🇸🇬 新加坡节点", "🇼🇸 台湾节点", "🇰🇷 韩国节点", {providers_tags} ] },
+    { "tag": "🍎 苹果服务", "type": "selector", "outbounds": [ "🎯 全球直连", "🚀 手动选择", "♻️ 自动选择", "🇭🇰 香港节点", "🇺🇸 美国节点", "🇯🇵 日本节点", "🇸🇬 新加坡节点", "🇼🇸 台湾节点", "🇰🇷 韩国节点", {providers_tags} ] },
+    { "tag": "Ⓜ️ 微软服务", "type": "selector", "outbounds": [ "🎯 全球直连", "🚀 手动选择", "♻️ 自动选择", "🇭🇰 香港节点", "🇺🇸 美国节点", "🇯🇵 日本节点", "🇸🇬 新加坡节点", "🇼🇸 台湾节点", "🇰🇷 韩国节点", {providers_tags} ] },
+    { "tag": "🎮 游戏平台", "type": "selector", "outbounds": [ "🎯 全球直连", "🚀 手动选择", "♻️ 自动选择", "🇭🇰 香港节点", "🇺🇸 美国节点", "🇯🇵 日本节点", "🇸🇬 新加坡节点", "🇼🇸 台湾节点", "🇰🇷 韩国节点", {providers_tags} ] },
+    { "tag": "🎮 Steam", "type": "selector", "outbounds": [ "🎯 全球直连", "🚀 手动选择", "♻️ 自动选择", "🇭🇰 香港节点", "🇺🇸 美国节点", "🇯🇵 日本节点", "🇸🇬 新加坡节点", "🇼🇸 台湾节点", "🇰🇷 韩国节点", {providers_tags} ] },
+    { "tag": "🚀 测速工具", "type": "selector", "outbounds": [ "🎯 全球直连", "🚀 手动选择", "♻️ 自动选择", "🇭🇰 香港节点", "🇺🇸 美国节点", "🇯🇵 日本节点", "🇸🇬 新加坡节点", "🇼🇸 台湾节点", "🇰🇷 韩国节点", {providers_tags} ] },
+    { "tag": "🔀 非标端口", "type": "selector", "outbounds": [ "🐟 漏网之鱼", "🎯 全球直连" ] },
+    { "tag": "🐟 漏网之鱼", "type": "selector", "outbounds": [ "🚀 手动选择", "♻️ 自动选择", "🎯 全球直连", "🇭🇰 香港节点", "🇺🇸 美国节点", "🇯🇵 日本节点", "🇸🇬 新加坡节点", "🇼🇸 台湾节点", "🇰🇷 韩国节点", {providers_tags} ] },
+
+    { "tag": "🇭🇰 香港节点", "type": "urltest", "tolerance": 50, "use_all_providers": true, "include": "(🇭🇰|港|HK|hk|Hong Kong|HongKong|HKG|九龙|Kowloon|新界)" },
+    { "tag": "🇺🇸 美国节点", "type": "urltest", "tolerance": 50, "use_all_providers": true, "include": "(🇺🇸|美|US|us|United States|USA|America|纽约|洛杉矶|西雅图|硅谷|芝加哥)" },
+    { "tag": "🇯🇵 日本节点", "type": "urltest", "tolerance": 50, "use_all_providers": true, "include": "(🇯🇵|日|JP|jp|Japan|东京|大阪|关西)" },
+    { "tag": "🇸🇬 新加坡节点", "type": "urltest", "tolerance": 50, "use_all_providers": true, "include": "(🇸🇬|新|SG|sg|Singapore|狮城)" },
+    { "tag": "🇼🇸 台湾节点", "type": "urltest", "tolerance": 50, "use_all_providers": true, "include": "(🇹🇼|🇼🇸|台|TW|tw|Taiwan|TPE|新北)" },
+    { "tag": "🇰🇷 韩国节点", "type": "urltest", "tolerance": 50, "use_all_providers": true, "include": "(🇰🇷|韩|KR|kr|Korea|首尔|ICN)" },
+
+    { "tag": "🎯 全球直连", "type": "direct" },
+    { "tag": "GLOBAL", "type": "selector", "outbounds": [ "🚀 手动选择", "🎯 全球直连" ] }
+  ],
+  "route": {
+    "rules": [
+      { "geosite": [ "private" ], "outbound": "🎯 全球直连" },
+      { "geoip": [ "private" ], "outbound": "🎯 全球直连" },
+
+      { "rule_set": [ "custom_direct_domain" ], "outbound": "🎯 全球直连" },
+      { "rule_set": [ "custom_direct_classical_ip" ], "outbound": "🎯 全球直连" },
+      { "rule_set": [ "custom_proxy_domain" ], "outbound": "🚀 手动选择" },
+      { "rule_set": [ "custom_proxy_classical_ip" ], "outbound": "🚀 手动选择" },
+
+      { "geosite": [ "google-cn" ], "outbound": "🎯 全球直连" },
+      { "geosite": [ "category-games@cn" ], "outbound": "🎯 全球直连" },
+      { "rule_set": [ "steam_cdn_classical" ], "outbound": "🎯 全球直连" },
+      { "geosite": [ "category-game-platforms-download" ], "outbound": "🎯 全球直连" },
+      { "geosite": [ "category-public-tracker" ], "outbound": "🎯 全球直连" },
+
+      { "geosite": [ "category-communication" ], "outbound": "💬 即时通讯" },
+      { "geosite": [ "category-social-media-!cn" ], "outbound": "🌐 社交媒体" },
+      { "geosite": [ "github" ], "outbound": "🚀 GitHub" },
+      { "geosite": [ "openai" ], "outbound": "🤖 ChatGPT" },
+      { "geosite": [ "category-ai-!cn" ], "outbound": "🤖 AI服务" },
+
+      { "geosite": [ "category-speedtest" ], "outbound": "🚀 测速工具" },
+      { "geosite": [ "steam" ], "outbound": "🎮 Steam" },
+      { "geosite": [ "youtube" ], "outbound": "📹 YouTube" },
+      { "geosite": [ "apple-tvplus" ], "outbound": "🎥 AppleTV+" },
+      { "geosite": [ "apple" ], "outbound": "🍎 苹果服务" },
+      { "geosite": [ "microsoft" ], "outbound": "Ⓜ️ 微软服务" },
+      { "geosite": [ "googlefcm" ], "outbound": "📢 谷歌FCM" },
+      { "geosite": [ "google" ], "outbound": "🇬 谷歌服务" },
+      { "geosite": [ "tiktok" ], "outbound": "🎶 TikTok" },
+      { "geosite": [ "netflix" ], "outbound": "🎥 Netflix" },
+      { "geosite": [ "disney" ], "outbound": "🎥 DisneyPlus" },
+      { "geosite": [ "hbo" ], "outbound": "🎥 HBO" },
+      { "geosite": [ "primevideo" ], "outbound": "🎥 PrimeVideo" },
+      { "geosite": [ "category-emby" ], "outbound": "🎥 Emby" },
+      { "geosite": [ "spotify" ], "outbound": "🎻 Spotify" },
+      { "geosite": [ "bahamut" ], "outbound": "📺 Bahamut" },
+      { "geosite": [ "category-games" ], "outbound": "🎮 游戏平台" },
+      { "geosite": [ "category-entertainment" ], "outbound": "🌎 国外媒体" },
+      { "geosite": [ "category-ecommerce" ], "outbound": "🛒 国外电商" },
+      { "geosite": [ "gfw" ], "outbound": "🚀 手动选择" },
+
+      { "geoip": [ "telegram" ], "outbound": "💬 即时通讯" },
+      { "geoip": [ "twitter" ], "outbound": "🌐 社交媒体" },
+      { "geoip": [ "facebook" ], "outbound": "🌐 社交媒体" },
+      { "geoip": [ "google" ], "outbound": "🇬 谷歌服务" },
+      { "geoip": [ "netflix" ], "outbound": "🎥 Netflix" },
+
+      { "geosite": [ "cn" ], "outbound": "🎯 全球直连" },
+      { "geoip": [ "cn" ], "outbound": "🎯 全球直连" },
+
+      { "rule_set": [ "custom_port_direct" ], "outbound": "🔀 非标端口" }
+    ],
+    "rule_set": [
+      {
+        "tag": "custom_direct_domain",
+        "type": "remote",
+        "format": "source",
+        "path": "./ruleset/custom_direct_domain.json",
+        "url": "https://testingcf.jsdelivr.net/gh/Aethersailor/Custom_OpenClash_Rules@main/rule/Custom_Direct_Domain.yaml",
+        "download_detour": "DIRECT"
+      },
+      {
+        "tag": "custom_direct_classical_ip",
+        "type": "remote",
+        "format": "source",
+        "path": "./ruleset/custom_direct_classical_ip.json",
+        "url": "https://testingcf.jsdelivr.net/gh/Aethersailor/Custom_OpenClash_Rules@main/rule/Custom_Direct_Classical_IP.yaml",
+        "download_detour": "DIRECT"
+      },
+      {
+        "tag": "custom_proxy_domain",
+        "type": "remote",
+        "format": "source",
+        "path": "./ruleset/custom_proxy_domain.json",
+        "url": "https://testingcf.jsdelivr.net/gh/Aethersailor/Custom_OpenClash_Rules@main/rule/Custom_Proxy_Domain.yaml",
+        "download_detour": "DIRECT"
+      },
+      {
+        "tag": "custom_proxy_classical_ip",
+        "type": "remote",
+        "format": "source",
+        "path": "./ruleset/custom_proxy_classical_ip.json",
+        "url": "https://testingcf.jsdelivr.net/gh/Aethersailor/Custom_OpenClash_Rules@main/rule/Custom_Proxy_Classical_IP.yaml",
+        "download_detour": "DIRECT"
+      },
+      {
+        "tag": "steam_cdn_classical",
+        "type": "remote",
+        "format": "source",
+        "path": "./ruleset/steam_cdn_classical.json",
+        "url": "https://testingcf.jsdelivr.net/gh/Aethersailor/Custom_OpenClash_Rules@main/rule/Steam_CDN_Classical.yaml",
+        "download_detour": "DIRECT"
+      },
+      {
+        "tag": "custom_port_direct",
+        "type": "remote",
+        "format": "source",
+        "path": "./ruleset/custom_port_direct.json",
+        "url": "https://testingcf.jsdelivr.net/gh/Aethersailor/Custom_OpenClash_Rules@main/rule/Custom_Port_Direct.yaml",
+        "download_detour": "DIRECT"
+      }
+    ],
+    "final": "🐟 漏网之鱼"
+  }
+}
